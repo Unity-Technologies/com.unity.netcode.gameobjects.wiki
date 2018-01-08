@@ -30,10 +30,6 @@ The custom data sent from Client to Server if ConnectionApproval is turned on. T
 Currently does nothing.
 ### EncryptMessages (optional, default = false)
 Currently does nothing.
-### UseUPnP (optional, default = false)
-If true, and you start as Server / Host. The MLAPI will attempt to open the port listened to automatically using UPnP. To get status, you can listen to the callback
-### UPnPCompleteCallack (optional, default = null)
-This method will be invoked with a bool indicating success and an IPAddress that is the Public IPAddress.
 
 ## Config mismatch
 During the initial handshake, a SHA256 checksum of certain fields of the config is sent over (256 bit / 32 bytes). This is to ensure that some fields that need to match between the client and server do so. The fields that need to be same between Clients and Server are:
