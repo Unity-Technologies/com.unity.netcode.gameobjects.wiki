@@ -36,7 +36,7 @@ If true, and you start as Server / Host. The MLAPI will attempt to open the port
 This method will be invoked with a bool indicating success and an IPAddress that is the Public IPAddress.
 
 ## Config mismatch
-During the initial handshake, a SHA256 checksum of certain fields of the config is sent over. This is to ensure that some fields that need to match between the client and server do so. The fields that need to be same between Clients and Server are:
+During the initial handshake, a SHA256 checksum of certain fields of the config is sent over (256 bit / 32 bytes). This is to ensure that some fields that need to match between the client and server do so. The fields that need to be same between Clients and Server are:
 * ProtocolVersion
 * Channels (both the name and QosType has to match)
 * MessageTypes
