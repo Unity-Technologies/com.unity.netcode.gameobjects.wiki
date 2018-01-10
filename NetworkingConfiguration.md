@@ -30,6 +30,10 @@ The custom data sent from Client to Server if ConnectionApproval is turned on. T
 Currently does nothing.
 ### EncryptMessages (optional, default = false)
 Currently does nothing.
+### AllowPassthroughMessage (optional, default = true)
+Enables MessageTypes in PassthroughMessageTypes to be sent from Client to Client.
+### PassthroughMessageTypes (optional, default = new List<string>())
+A list of messageTypes that is allowed to be sent between Clients.
 
 ## Config mismatch
 During the initial handshake, a SHA256 checksum of certain fields of the config is sent over (256 bit / 32 bytes). This is to ensure that some fields that need to match between the client and server do so. The fields that need to be same between Clients and Server are:
@@ -38,5 +42,7 @@ During the initial handshake, a SHA256 checksum of certain fields of the config 
 * MessageTypes
 * HandleObjectSpawning
 * CompressMessages
-* EncryptMessages
+* EncryptMessages 
+* AllowPassthroughMessages
+* PassthroughMessageTypes
 
