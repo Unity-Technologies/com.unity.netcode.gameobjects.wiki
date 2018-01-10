@@ -1,5 +1,5 @@
 During every new connection the MLAPI performs a handshake on top of the one(s) done by the LLAPI. This is to ensure that the NetworkingConfiguration's match up between the Client and Server. In the NetworkingConfiguration you can specify to enable ConnectionApproval. 
-```
+```csharp
 NetworkingConfiguration config = new NetworkingConfiguration()
 {
     Address = "127.0.0.1",
@@ -8,7 +8,7 @@ NetworkingConfiguration config = new NetworkingConfiguration()
 }
 ```
 However, when ConnectionApproval is true (default false) you are also required to provide a callback where you put your approval logic inside. (Server only) Example:
-```
+```csharp
 private void Setup() 
 {
     NetworkingConfiguration config = new NetworkingConfiguration()
@@ -31,7 +31,7 @@ private void ApprovalCheck(byte[] connectionData, int connectionId, Action<int, 
 ```
 ## Connection data
 The connectionData parameter is any custom data of your choice that the client should send to the server. Usually this should be some sort of ticket, room password or similar that will decide if a connection should be approved or not. The connectionData is specified on the Client side in the NetworkingConfiguration supplied when connecting. Example:
-```
+```csharp
 NetworkingConfiguration config = new NetworkingConfiguration()
 {
     Address = "127.0.0.1",
