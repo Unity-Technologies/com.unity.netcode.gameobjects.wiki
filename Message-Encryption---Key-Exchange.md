@@ -10,9 +10,9 @@ The key exchange works like this:
 
 if DenyUntrustedKeys is enabled
 * Server sends its public data for the exchange and then sends a signed copy of it (signed with the server private key)
-* Client recieves the server public data and creates the same key as the Server has done.
-* Client decrypts the encrypted version with the server Public Key. If the non encrypted version doesnt decrypted signed version. The client will disconnect as someone has altered the exchange.
+* Client receives the server public data and creates the same key as the Server has done.
+* Client decrypts the encrypted version with the server Public Key. If the unsigned version doesn't match the decrypted signed version. The client will disconnect as someone has altered the exchange.
 
 if DenyUntrustedKeys is disabled
 * Server sends its public data for the exchange
-* Client recieves the server public data for and saves the encryption key
+* Client receives the server public data for and saves the encryption key
