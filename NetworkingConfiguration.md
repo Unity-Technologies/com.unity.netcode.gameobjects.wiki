@@ -6,6 +6,10 @@ This is an unsigned 16-bit integer (2 bytes). It can be used for versioning. Thi
 This is a dictionary where the key is any string that will identify your channels. As an example, you might have a channel called "Damage" which will be of QosType AllCostDelivery. If you simply specify the channel "Damage" when sending messages. The AllCostDelivery will then be used. **The string is just there to abstract the use of channels and will not affect performance**
 ### MessageTypes (optional, default = new List<string>())
 This is a string list that will be used for the MLAPI to decide which message handlers to map the message to. **Internally the string is mapped to an unsigned 16-bit integer (2 bytes) and thus long message names does not waste bandwidth.**
+### PassthroughMessageTypes (optional, new List<string>())
+This is the messageTypes that are allowed to be used as a passthrough message. These message types are to be treated with care. The server doesn't verify the content of the message. Only the sender.
+###RegisteredScenes (optional, new List<string>())
+The scene names that are "registered" for switching. A server can request clients to switch to any of these scenes at any time.
 ### MessageBufferSize (optional, default = 65535)
 This is the byte size of the internal receive buffer used to transfer data between the Transport layer and the MLAPI. Messages cannot be larger than this value. I recommend leaving it at its default value. **The MLAPI will only allocate this buffer once**
 ### MaxMessagesPerFrame (optional, default = 150)
@@ -24,6 +28,8 @@ If set to true, the server will have to register a ConnectionApprovalCallback an
 A method that takes a byte[] (client data), a integer (clientId) and a Action<int, bool>. The method should invoke the action with the integer provided (clientId) and a bool deciding if it should get accepted or denied (true = accepted, false = denied)
 ### ConnectionData (optional, default = null)
 The custom data sent from Client to Server if ConnectionApproval is turned on. This doesn't have to be set if ConnectionApproval is turned on. If for example you only use ConnectonApproval to deny players from joining midgame, this could be left empty. 
+### SecondsHistory (optional, default = 5)
+The number of seconds the LagCompensation system will keep a history of a objects movements. Increasing this will increase memory usage on the server. More than one second is often not neccecary.
 ### HandleObjectSpawning (optional, default = true)
 **Currently not very tested with this off, but should work fine**. This decides if the MLAPI should handle Player and Object spawning for you.
 ### CompressMessages (optional, default = false)
@@ -34,15 +40,18 @@ Currently does nothing.
 Enables MessageTypes in PassthroughMessageTypes to be sent from Client to Client.
 ### PassthroughMessageTypes (optional, default = new List<string>())
 A list of messageTypes that is allowed to be sent between Clients.
+### EnableSceneSwitching (optional, default = true)
+This enables scene switching.
 
 ## Config mismatch
 During the initial handshake, a SHA256 checksum of certain fields of the config is sent over (256 bit / 32 bytes). This is to ensure that some fields that need to match between the client and server do so. The fields that need to be same between Clients and Server are:
 * ProtocolVersion
 * Channels (both the name and QosType has to match)
+* RegisteredScenes
 * MessageTypes
 * HandleObjectSpawning
 * CompressMessages
 * EncryptMessages 
 * AllowPassthroughMessages
 * PassthroughMessageTypes
-
+* EnableSceneSwitching
