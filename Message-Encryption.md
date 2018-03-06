@@ -1,3 +1,4 @@
+![](https://i.imgur.com/m9iGuS9.png)
 **Currently message encryption is WIP**
 
 If Diffie-Hellman is enabled in the NetworkingConfiguration, an EC Diffie-Hellman key exchange will take place during the MLAPI handshake. This key exchange is susceptible to a man in the middle attack. During a player hosted session, there is not too much you can do about this unless you have a separate way of securely communicating. 
