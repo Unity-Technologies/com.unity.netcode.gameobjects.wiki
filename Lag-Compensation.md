@@ -8,8 +8,7 @@ LagCompensationManager.Simulate(1f, () =>
 {
     for (int i = 0; i < LagCompensationManager.SimulationObjects.Count; i++)
     {
-        GameObject go = new GameObject();
-        go.transform.position = LagCompensationManager.SimulationObjects[i].transform.position;
+        //Do your stuff here. Raycasts etc.
     }
 });
 ```
@@ -20,8 +19,7 @@ LagCompensationManager.Simulate(1, () =>
 {
     for (int i = 0; i < LagCompensationManager.SimulationObjects.Count; i++)
     {
-        GameObject go = new GameObject();
-        go.transform.position = LagCompensationManager.SimulationObjects[i].transform.position;
+        //Do your stuff here. Raycasts etc.
     }
 });
 ```
