@@ -6,10 +6,7 @@ A lag compensation can then be executed like this:
 //1f is the amount of seconds to go back in time.
 LagCompensationManager.Simulate(1f, () =>
 {
-    for (int i = 0; i < LagCompensationManager.SimulationObjects.Count; i++)
-    {
-        //Do your stuff here. Raycasts etc.
-    }
+    //Do your stuff here. Raycasts etc.
 });
 ```
 or
@@ -17,9 +14,6 @@ or
 //One in this case is the clientId 1's roundtriptime / 2
 LagCompensationManager.Simulate(1, () =>
 {
-    for (int i = 0; i < LagCompensationManager.SimulationObjects.Count; i++)
-    {
-        //Do your stuff here. Raycasts etc.
-    }
+    //Do your stuff here. Raycasts etc.
 });
 ```
