@@ -28,7 +28,7 @@ private void ApprovalCheck(byte[] connectionData, int connectionId, Action<int, 
     //If approve is true, the connection gets added. If it's false. The client gets disconnected
     callback(connectionId, approve);
 }
-```csharp
+```
 ## Connection data
 The connectionData parameter is any custom data of your choice that the client should send to the server. Usually, this should be some sort of ticket, room password or similar that will decide if a connection should be approved or not. The connectionData is specified on the Client side in the NetworkingConfiguration supplied when connecting. Example:
 ```csharp
