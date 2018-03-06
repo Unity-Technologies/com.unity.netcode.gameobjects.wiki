@@ -1,3 +1,4 @@
+![](https://i.imgur.com/m9iGuS9.png)
 The NetworkingConfiguration is a class that is required to start a Client, Server or a Host. The fields it takes are (In case I forget to update and you want the updated version. Check the source)
 
 ### ProtocolVersion (optional, default = 0)
