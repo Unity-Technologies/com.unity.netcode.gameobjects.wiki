@@ -25,7 +25,7 @@ public class NetworkAnimatorEditor : Editor
         m_Initialized = true;
         m_AnimSync = target as NetworkedAnimator;
 
-        m_AnimatorProperty = serializedObject.FindProperty("m_Animator");
+        m_AnimatorProperty = serializedObject.FindProperty("_animator");
         m_AnimatorLabel = new GUIContent("Animator", "The Animator component to synchronize.");
     }
 
