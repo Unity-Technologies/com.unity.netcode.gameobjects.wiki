@@ -33,3 +33,7 @@ Notes:
 3. Vector2's are sent as X,Y (2 floats)
 
 Each NetworkedObject controlls the NetworkedBehaviours that's child of it. You can not add, remove or reorder the NetworkedBehaviours of an NetworkedObject. You can however add NetworkedObjects as child of other NetworkedObjects and thus new NetworkedBehaviours can be added. 
+
+**Important note**
+The ORDER of the NetworkedBehaviours needs to be the same across all projects (if you use different ones).
+The order is the order the NetworkedBehaviours gets reported by the GetComponentsInChildren methid. The SyncedVar fields also needs to have the same NAMES. The fields gets sorted by their name.
