@@ -41,7 +41,7 @@ Currently does nothing.
 Enables MessageTypes in PassthroughMessageTypes to be sent from Client to Client.
 ### PassthroughMessageTypes (optional, default = new List<string>())
 A list of messageTypes that is allowed to be sent between Clients.
-### EnableSceneSwitching (optional, default = true)
+### EnableSceneSwitching (optional, default = false)
 This enables scene switching.
 
 ## Config mismatch
