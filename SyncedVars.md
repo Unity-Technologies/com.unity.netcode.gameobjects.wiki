@@ -1,0 +1,34 @@
+![](https://i.imgur.com/m9iGuS9.png)
+SyncedVar's are a really powerful feature in the MLAPI. They originate from the HLAPI and inspiration is taken from there. They do however have fewer limitations in the MLAPI.
+
+The current limitations of using SyncedVars are:
+* Have no more than 255 SyncedVars per NetworkedBehaviour
+_If you are willing to sacrifice another byte of overhead, you can up this limit to 65536. Open an issue if you need this_
+* Have no more than 65536 NetworkedBehaviours per NetworkedObject
+* SyncedVars can only Sync these types as of now. But new ones can be added super easily. Open an issue if you need a type added.
+`
+        Bool,
+        Byte,
+        Char,
+        Double,
+        Single*,
+        Int,
+        Long,
+        SByte,
+        Short,
+        UInt,
+        ULong,
+        UShort,
+        String,
+        Vector3,
+        Vector2,
+        Quaternion
+`
+_* A single is another name for a float_
+
+Notes:
+1. Quaternion's are sent as the X,Y,Z components of the eulerAngles to save space. (3 floats)
+2. Vector3's are sent as X,Y,Z (3 floats)
+3. Vector2's are sent as X,Y (2 floats)
+
+Each NetworkedObject controlls the NetworkedBehaviours that's child of it. You can not add, remove or reorder the NetworkedBehaviours of an NetworkedObject. You can however add NetworkedObjects as child of other NetworkedObjects and thus new NetworkedBehaviours can be added. 
