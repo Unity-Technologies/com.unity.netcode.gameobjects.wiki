@@ -13,8 +13,8 @@ This is the messageTypes that are allowed to be used as a passthrough message. T
 The scene names that are "registered" for switching. A server can request clients to switch to any of these scenes at any time.
 ### MessageBufferSize (optional, default = 65535)
 This is the byte size of the internal receive buffer used to transfer data between the Transport layer and the MLAPI. Messages cannot be larger than this value. I recommend leaving it at its default value. **The MLAPI will only allocate this buffer once**
-### MaxMessagesPerFrame (optional, default = 150)
-This is the maximum amount of network messages that should be processed every frame. This prevents freezes. If the number is negative the MLAPI will have no limit of MessagesPerFrame. **If you run a Server and have limited its framerate to for example 64 frames per second and you have 1 max message per frame. If you then have 65 clients all sending 1 message per second the server will receive more messages than it processes. Thus filling the buffer and eventually the Transport queue will be filled and messages will be dropped.**
+### Tickrate (optional, default = 64)
+Server tickrate.
 ### MaxConnections (optional, default = 100)
 The maximum amount of connections (clients) the Transport can handle.
 ### Port (optional, default = 7777)
