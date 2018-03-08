@@ -24,6 +24,7 @@ _If you are willing to sacrifice another byte of overhead, you can up this limit
         Vector2,
         Quaternion
 `
+
 _* A single is another name for a float_
 
 Notes:
