@@ -43,8 +43,6 @@ Enables MessageTypes in PassthroughMessageTypes to be sent from Client to Client
 A list of messageTypes that is allowed to be sent between Clients.
 ### EnableSceneSwitching (optional, default = false)
 This enables scene switching.
-### UseLegacyChannel (optional, default = false)
-If enabled, the MLAPI will communicate via the ReliableSequenced channel, otherwise it will use the ReliableFragmentedSequenced channel. The ReliableFragmentedSequenced does not exist in older versions of Unity.
 
 ## Config mismatch
 During the initial handshake, a SHA256 checksum of certain fields of the config is sent over (256 bit / 32 bytes). This is to ensure that some fields that need to match between the client and server do so. The fields that need to be same between Clients and Server are:
