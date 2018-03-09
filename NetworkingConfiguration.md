@@ -14,7 +14,9 @@ The scene names that are "registered" for switching. A server can request client
 #### MessageBufferSize (optional, default = 65535)
 This is the byte size of the internal receive buffer used to transfer data between the Transport layer and the MLAPI. Messages cannot be larger than this value. I recommend leaving it at its default value. **The MLAPI will only allocate this buffer once**
 #### ReceiveTickrate (optional, default = 64)
-How many times per second the recieve buffer will be fully processed. If this value is less than or equal to 0, it will empty the buffer every frame.
+How many times per second the recieve buffer will be fully processed. If this value is less than or equal to 0, it will empty the buffer every frame. It might not empty the buffer if there are more messages than the MaxReceiveEventsPerTickRate setting allows.
+#### MaxReceiveEventsPerTickRate (optional, default = 500)
+How many messages at max will be processed every recieve tick. This is to prevent a constant flow of data preventing the game from ever going to the next frame. If this is set to 0 or less, the feature will be turned off.
 #### SendTickrate (optional, default = 64)
 How many times per second the pending messages will be sent off. If this value is less than or equal to 0, it will send all the pending messages every frame.
 #### EventTickrate (optional, default = 64)
