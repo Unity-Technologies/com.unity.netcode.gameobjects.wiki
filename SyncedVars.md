@@ -25,7 +25,7 @@ _If you are willing to sacrifice another byte of overhead, you can up this limit
         Quaternion
 `
 
-_* A single is another name for a float_
+_* A single is another name for a float (Single precision floating point value)_
 
 Notes:
 1. Quaternion's are sent as the X,Y,Z components of the eulerAngles to save space. (3 floats)
