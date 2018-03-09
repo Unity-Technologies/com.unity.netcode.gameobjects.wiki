@@ -14,11 +14,11 @@ The scene names that are "registered" for switching. A server can request client
 ### MessageBufferSize (optional, default = 65535)
 This is the byte size of the internal receive buffer used to transfer data between the Transport layer and the MLAPI. Messages cannot be larger than this value. I recommend leaving it at its default value. **The MLAPI will only allocate this buffer once**
 ### ReceiveTickrate (optional, default = 64)
-How many times per second the recieve buffer will be fully processed.
+How many times per second the recieve buffer will be fully processed. If this value is less than or equal to 0, it will empty the buffer every frame.
 ### SendTickrate (optional, default = 64)
-How many times per second the pending messages will be sent off.
+How many times per second the pending messages will be sent off. If this value is less than or equal to 0, it will send all the pending messages every frame.
 ### EventTickrate (optional, default = 64)
-How many times per second the MLAPI events will run. This includes SyncVar dirty checks and Lag compensation tracking.
+How many times per second the MLAPI events will run. This includes SyncVar dirty checks and Lag compensation tracking. If this value is less than or equal to 0, it will run the events every frame. This increases lag compensation precision.
 ### MaxConnections (optional, default = 100)
 The maximum amount of connections (clients) the Transport can handle.
 ### Port (optional, default = 7777)
