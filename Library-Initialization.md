@@ -1,4 +1,4 @@
-![](https://i.imgur.com/m9iGuS9.png)
+![](https://i.imgur.com/d0amtqs.png)
 Initializing the MLAPI is fairly simple. You need a GameObject with the NetworkingManager component added to it. The NetworkingManager class has a static singleton reference to itself making it easy to access from anywhere.
 To initialize the library. You have three options. All of them require a NetworkingConfiguration (see the NetworkingConfiguration wiki page for more information)
 
