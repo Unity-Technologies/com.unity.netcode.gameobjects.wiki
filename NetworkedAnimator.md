@@ -1,4 +1,4 @@
-![](https://i.imgur.com/m9iGuS9.png)
+![](https://i.imgur.com/d0amtqs.png)
 The NetworkedAnimator, unlike the NetworkedTransform is a port of the HLAPI's NetworkedAnimator. 
 To use the editor part of the NetworkedAnimator. You need to create a script called NetworkedAnimatorEditor in the Assets/Editor folder if such folder doesn't exist, you need to create it. The editor script is also a port of the HLAPI's Editor script.
 ```csharp
