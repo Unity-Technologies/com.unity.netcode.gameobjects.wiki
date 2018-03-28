@@ -1,4 +1,4 @@
-![](https://i.imgur.com/m9iGuS9.png)
+![](https://i.imgur.com/d0amtqs.png)
 The NetworkedTransform is a "prototype component" included in the MLAPI. It's a component that was designed to be used for prototyping but can probably be used more extensively than that far into development and even into production.
 
 #### Configuration
