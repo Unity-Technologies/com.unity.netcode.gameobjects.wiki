@@ -1,4 +1,4 @@
-![](https://i.imgur.com/m9iGuS9.png)
+![](https://i.imgur.com/d0amtqs.png)
 SyncedVar's are a really powerful feature in the MLAPI. They originate from the HLAPI and inspiration is taken from there. They do however have fewer limitations in the MLAPI.
 
 The current limitations of using SyncedVars are:
