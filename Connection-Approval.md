@@ -1,4 +1,4 @@
-![](https://i.imgur.com/m9iGuS9.png)
+![](https://i.imgur.com/d0amtqs.png)
 During every new connection the MLAPI performs a handshake on top of the one(s) done by the LLAPI. This is to ensure that the NetworkingConfiguration's match up between the Client and Server. In the NetworkingConfiguration you can specify to enable ConnectionApproval. 
 ```csharp
 NetworkingConfiguration config = new NetworkingConfiguration()
