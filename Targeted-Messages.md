@@ -3,3 +3,4 @@ The Send methods are available in "Target" variants. The normal send methods get
 
 _If you have previously worked in the Unity HLAPI. This is how ClientRPC's work. They only get invoked on the object they are called on._
 
+In versions later than v0.1.1, target messages invoke only the message handler on the specific NetworkedBehaviour that registered it and where it got sent from. In versions earlier or equal to v0.1.1 all listeners on the networkedObject get's invoked. I.E all NetworkedBehaviours on a particular NetworkedObject
