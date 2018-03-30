@@ -28,12 +28,15 @@ _If you are willing to sacrifice another byte of overhead, you can up this limit
 
 _* A single is another name for a float (Single precision floating point value)_
 
-Notes:
-1. Quaternion's are sent as the X,Y,Z components of the eulerAngles to save space. (3 floats)
-2. Vector3's are sent as X,Y,Z (3 floats)
-3. Vector2's are sent as X,Y (2 floats)
+**Notes**
+* Quaternion's are sent as the X,Y,Z components of the eulerAngles to save space. (3 floats)
+* Vector3's are sent as X,Y,Z (3 floats)
+* Vector2's are sent as X,Y (2 floats)
+* Byte Arrays have two extra bytes sent once it's synced. 
+* Byte Arrays have the whole byte array is synced and not just the changes.
+* Byte Arrays have a size limit of 65536 bytes.
 
-Each NetworkedObject controlls the NetworkedBehaviours that's child of it. You can not add, remove or reorder the NetworkedBehaviours of an NetworkedObject. You can however add NetworkedObjects as child of other NetworkedObjects and thus new NetworkedBehaviours can be added. 
+Each NetworkedObject controls the NetworkedBehaviours that's child of it. You can not add, remove or reorder the NetworkedBehaviours of an NetworkedObject. You can however add NetworkedObjects as child of other NetworkedObjects and thus new NetworkedBehaviours can be added. 
 
 **Important note**
 
