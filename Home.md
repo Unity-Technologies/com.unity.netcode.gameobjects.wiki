@@ -2,28 +2,3 @@
 Welcome to the MLAPI wiki!
 
 Please check the wiki articles to get started!
-
-# Getting Started
-* [Getting Started](https://github.com/TwoTenPvP/MLAPI/wiki/Getting-Started)
-* [Library Initialization](https://github.com/TwoTenPvP/MLAPI/wiki/Library-Initialization)
-* [Networking Configuration](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingConfiguration)
-* [Connection Approval](https://github.com/TwoTenPvP/MLAPI/wiki/Connection-Approval)
-# The Basics
-* [Object Spawning](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Spawning)
-* [SyncedVars](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
-* [Targeted Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
-* [Scene Management](https://github.com/TwoTenPvP/MLAPI/wiki/Scene-Management)
-* [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
-# Components
-## Core
-* NetworkingManager
-* TrackedObject
-* NetworkedObject
-## Prototyping
-* [NetworkedAnimator](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedAnimator)
-* [NetworkedTransform](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedTransform)
-* [NetworkedNavMeshAgent](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedNavMeshAgent)
-# Advanced Topics
-* [Encryption](https://github.com/TwoTenPvP/MLAPI/wiki/Message-Encryption)
-* [Networked Object Pooling](https://github.com/TwoTenPvP/MLAPI/wiki/Networked-Object-Pooling)
-* [Lag Compensation](https://github.com/TwoTenPvP/MLAPI/wiki/Lag-Compensation)
