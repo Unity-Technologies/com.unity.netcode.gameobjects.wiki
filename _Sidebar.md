@@ -13,7 +13,7 @@
 ## Core
 * [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
 * [TrackedObject](https://github.com/TwoTenPvP/MLAPI/wiki/TrackedObject)
-* NetworkedObject
+* [NetworkedObject](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedObject)
 ## Prototyping
 * [NetworkedAnimator](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedAnimator)
 * [NetworkedTransform](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedTransform)
