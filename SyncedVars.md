@@ -22,7 +22,8 @@ _If you are willing to sacrifice another byte of overhead, you can up this limit
         String,
         Vector3,
         Vector2,
-        Quaternion
+        Quaternion,
+        ByteArray
 `
 
 _* A single is another name for a float (Single precision floating point value)_
