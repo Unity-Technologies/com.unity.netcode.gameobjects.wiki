@@ -12,7 +12,7 @@
 # Components
 ## Core
 * [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
-* TrackedObject
+* [TrackedObject](https://github.com/TwoTenPvP/MLAPI/wiki/TrackedObject)
 * NetworkedObject
 ## Prototyping
 * [NetworkedAnimator](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedAnimator)
