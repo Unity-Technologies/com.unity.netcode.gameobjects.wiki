@@ -10,11 +10,11 @@
 * [Scene Management](https://github.com/TwoTenPvP/MLAPI/wiki/Scene-Management)
 * [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 # Components
-## Core
+### Core
 * [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
 * [TrackedObject](https://github.com/TwoTenPvP/MLAPI/wiki/TrackedObject)
 * [NetworkedObject](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedObject)
-## Prototyping
+### Prototyping
 * [NetworkedAnimator](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedAnimator)
 * [NetworkedTransform](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedTransform)
 * [NetworkedNavMeshAgent](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedNavMeshAgent)
