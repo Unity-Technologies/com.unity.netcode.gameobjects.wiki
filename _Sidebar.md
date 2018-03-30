@@ -10,14 +10,14 @@
 * [Scene Management](https://github.com/TwoTenPvP/MLAPI/wiki/Scene-Management)
 * [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 # Components
-### Core
-* [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
-* [TrackedObject](https://github.com/TwoTenPvP/MLAPI/wiki/TrackedObject)
-* [NetworkedObject](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedObject)
-### Prototyping
-* [NetworkedAnimator](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedAnimator)
-* [NetworkedTransform](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedTransform)
-* [NetworkedNavMeshAgent](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedNavMeshAgent)
+* [Core Components](https://github.com/TwoTenPvP/MLAPI/wiki/Core-Components)
+  * [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
+  * [TrackedObject](https://github.com/TwoTenPvP/MLAPI/wiki/TrackedObject)
+  * [NetworkedObject](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedObject)
+* [Prototype Components](https://github.com/TwoTenPvP/MLAPI/wiki/Prototype-Components)
+  * [NetworkedAnimator](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedAnimator)
+  * [NetworkedTransform](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedTransform)
+  * [NetworkedNavMeshAgent](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedNavMeshAgent)
 # Advanced Topics
 * [Encryption](https://github.com/TwoTenPvP/MLAPI/wiki/Message-Encryption)
 * [Networked Object Pooling](https://github.com/TwoTenPvP/MLAPI/wiki/Networked-Object-Pooling)
