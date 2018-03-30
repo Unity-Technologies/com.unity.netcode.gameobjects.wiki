@@ -11,7 +11,7 @@
 * [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 # Components
 ## Core
-* NetworkingManager
+* [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
 * TrackedObject
 * NetworkedObject
 ## Prototyping
