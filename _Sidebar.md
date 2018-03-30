@@ -11,9 +11,9 @@
 * [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 # Components
 ## Core
-* NetworkingManager (Coming Soon)
-* TrackedObject (Coming Soon)
-* NetworkedObject (Coming Soon)
+* NetworkingManager
+* TrackedObject
+* NetworkedObject
 ## Prototyping
 * [NetworkedAnimator](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedAnimator)
 * [NetworkedTransform](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkedTransform)
