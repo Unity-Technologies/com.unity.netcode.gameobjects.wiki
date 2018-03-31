@@ -1,5 +1,4 @@
 ![](https://i.imgur.com/d0amtqs.png)
-**Currently message encryption is WIP**
 
 If Diffie-Hellman is enabled in the NetworkingConfiguration, an EC Diffie-Hellman key exchange will take place during the MLAPI handshake. This key exchange is susceptible to a man in the middle attack. During a player hosted session, there is not too much you can do about this unless you have a separate way of securely communicating. 
 
@@ -9,11 +8,11 @@ The key exchange works like this:
 * Client sends its MLAPI handshake and includes its public data for the key exchange
 * Server receives the handshake and saves the encryption key
 
-if DenyUntrustedKeys is enabled
+if SignKeyExchange is enabled
 * Server sends its public data for the exchange and then sends a signed copy of it (signed with the server private key)
 * Client receives the server public data and creates the same key as the Server has done.
 * Client decrypts the encrypted version with the server Public Key. If the unsigned version doesn't match the decrypted signed version. The client will disconnect as someone has altered the exchange.
 
-if DenyUntrustedKeys is disabled
+if SignKeyExchange is disabled
 * Server sends its public data for the exchange
 * Client receives the server public data for and saves the encryption key
