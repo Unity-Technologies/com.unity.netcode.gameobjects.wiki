@@ -9,6 +9,8 @@ This is a dictionary where the key is any string that will identify your channel
 This is a string list that will be used for the MLAPI to decide which message handlers to map the message to. **Internally the string is mapped to an unsigned 16-bit integer (2 bytes) and thus long message names does not waste bandwidth.**
 #### PassthroughMessageTypes (optional, new List<string>())
 This is the messageTypes that are allowed to be used as a passthrough message. These message types are to be treated with care. The server doesn't verify the content of the message. Only the sender.
+#### EncrypedChannels (optional, new HashSet<int>())
+This is the channelId's that use encryption. If a message is sent down one of those channels. It will be encrypted. Multiclient sending is not supported.
 #### RegisteredScenes (optional, new List<string>())
 The scene names that are "registered" for switching. A server can request clients to switch to any of these scenes at any time.
 #### MessageBufferSize (optional, default = 65535)
@@ -39,11 +41,27 @@ The custom data sent from Client to Server if ConnectionApproval is turned on. T
 The number of seconds the LagCompensation system will keep a history of a objects movements. Increasing this will increase memory usage on the server. More than one second is often not neccecary.
 #### HandleObjectSpawning (optional, default = true)
 **Currently not very tested with this off, but should work fine**. This decides if the MLAPI should handle Player and Object spawning for you.
-#### CompressMessages (optional, default = false)
-Currently does nothing.
-#### EncryptMessages (optional, default = false)
-Currently does nothing.
-#### AllowPassthroughMessage (optional, default = true)
+#### EncryptMessages (optional, default = true)
+If enabled, a Diffie Hellman key exchange will take place during the handshake and encrypted messaging will be enabled.
+#### SignKeyExchange (optinonal, default = true)
+If enabled and EncryptMessages is enabled, the diffiehellman key exchange will be signed with the RSA keys provided.
+#### RSAPrivateKey
+The RSA Private key used for signing the keyexchange.
+
+**Default**
+
+```xml
+<RSAKeyValue><Modulus>vBEvOQki/EftWOgwh4G8/nFRvcDJLylc8P7Dhz5m/hpkkNtAMzizNKYUrGbs7sYWlEuMYBOWrzkIDGOMoOsYc9uCi+8EcmNoHDlIhK5yNfZUexYBF551VbvZ625LSBR7kmBxkyo4IPuA09fYCHeUFm3prt4h6aTD0Hjc7ZsJHUU=</Modulus><Exponent>EQ==</Exponent><P>ydgcrq5qLJOdDQibD3m9+o3/dkKoFeCC110dnMgdpEteCruyBdL0zjGKKvjjgy3XTSSp43EN591NiXaBp0JtDw==</P><Q>7obHrUnUCsSHUsIJ7+JOrupcGrQ0XaYcQ+Uwb2v7d2YUzwZ46U4gI9snfD2J0tc3DGEh3v3G0Q8q7bxEe3H4aw==</Q><DP>L34k3c6vkgSdbHp+1nb/hj+HZx6+I0PijQbZyolwYuSOmR0a1DGjA1bzVWe9D86NAxevgM9OkOjG8yrxVIgZqQ==</DP><DQ>OB+2gyBuIKa2bdNNodrlVlVC2RtXnZB/HwjAGjeGdnJfP8VJoE6eJo3rLEq3BG7fxq1xYaUfuLhGVg4uOyngGQ==</DQ><InverseQ>o97PimYu58qH5eFmySRCIsyhBr/tK2GM17Zd9QQPJZRSorrhIJn1m6gwQ/G5aJLIM/3Yl04CoyqmQGsPXMzW2w==</InverseQ><D>CxAR1i22w4vCquB7U0Pd8Nl9R2Wxez6rHTwpnoszPB+rkAzlqKj7e5FMgpykhoQfciKPyWqQZKkAeTMIRbN56JinvpAt5POId/28HDd5xjGymHE81k3RzoHqzQXFIOF1TSYKUWzjPPF/TU4nn7auD4i6lOODATsMqtLr5DRBN/0=</D></RSAKeyValue>
+```
+#### RSAPublicKey
+The RSA Public key used for signing the keyexchange.
+
+**Default**
+
+```xml
+<RSAKeyValue><Modulus>vBEvOQki/EftWOgwh4G8/nFRvcDJLylc8P7Dhz5m/hpkkNtAMzizNKYUrGbs7sYWlEuMYBOWrzkIDGOMoOsYc9uCi+8EcmNoHDlIhK5yNfZUexYBF551VbvZ625LSBR7kmBxkyo4IPuA09fYCHeUFm3prt4h6aTD0Hjc7ZsJHUU=</Modulus><Exponent>EQ==</Exponent></RSAKeyValue>
+```
+#### AllowPassthroughMessages (optional, default = true)
 Enables MessageTypes in PassthroughMessageTypes to be sent from Client to Client.
 #### PassthroughMessageTypes (optional, default = new List<string>())
 A list of messageTypes that is allowed to be sent between Clients.
@@ -57,8 +75,8 @@ During the initial handshake, a SHA256 checksum of certain fields of the config 
 * RegisteredScenes
 * MessageTypes
 * HandleObjectSpawning
-* CompressMessages
-* EncryptMessages 
+* EnableEncryption
+* SignKeyExchange
 * AllowPassthroughMessages
 * PassthroughMessageTypes
 * EnableSceneSwitching
