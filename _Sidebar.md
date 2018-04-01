@@ -22,3 +22,4 @@
 * [Encryption](https://github.com/TwoTenPvP/MLAPI/wiki/Message-Encryption)
 * [Networked Object Pooling](https://github.com/TwoTenPvP/MLAPI/wiki/Networked-Object-Pooling)
 * [Lag Compensation](https://github.com/TwoTenPvP/MLAPI/wiki/Lag-Compensation)
+* [Binary Serialization](https://github.com/TwoTenPvP/MLAPI/wiki/Binary-Serialization)
