@@ -51,6 +51,8 @@ SyncedVars can have "hooks". This is a method that will get invoked after a sync
 [SyncedVar(hook = "MyMethod")]
 ```
 ## Target
+_The Target feature is only avalible in versions > v1.0.0_
+
 SyncedVars can be "targeted". This means that the SyncedVar will only be sent to the client that owns a certain object. This will drastically save bandwidth for variables that doesn't need to be synced to everyone. It does however have a performance cost when syncing targeted SyncedVars, this is because two Sync messages has to be created for every NetworkedBehaviour. One for non owners that only contains SyncedVars are not targeted. And one including every dirty field. This cost is however very minor.
 
 Usage:
