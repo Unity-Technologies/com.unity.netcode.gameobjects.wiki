@@ -5,8 +5,7 @@ Each project needs one active NetworkingManager. It only has a few options:
 * **DontDestroy** - If enabled, the GameObject the component sits on will be set to DontDestroyOnLoad
 * **RunInBackground** - If enabled, this will cause the Unity RunInBackground to be set to true.
 
-* **Spawnable Prefabs** - This is the list of prefabs that should be spawnable across the network.
-* **DefaultPlayerPrefab** - This is the PlayerPrefab that each players gets spawned with.
+* **NetworkConfig** - The NetworkConfig to use
 
 ### Methods
 * **StartServer** - Starts clientless server
