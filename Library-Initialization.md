@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/d0amtqs.png)
 Initializing the MLAPI is fairly simple. You need a GameObject with the NetworkingManager component added to it. The NetworkingManager class has a static singleton reference to itself making it easy to access from anywhere.
-To initialize the library. You have three options. All of them require a NetworkingConfiguration (see the NetworkingConfiguration wiki page for more information)
+To initialize the library. You have three options.
 
 * Host mode
 
@@ -8,7 +8,7 @@ This mode runs a Server and a virtual Client connected to its own server.
 
 Usage:
 ```csharp
-NetworkingManager.singleton.StartHost(myNetworkConfig);
+NetworkingManager.singleton.StartHost();
 ```
 * Client mode
 
@@ -16,7 +16,7 @@ This mode runs a Client that connects to a Server or Host.
 
 Usage:
 ```csharp
-NetworkingManager.singleton.StartClient(myNetworkConfig);
+NetworkingManager.singleton.StartClient();
 ```
 * Server mode
 
@@ -24,5 +24,5 @@ This mode runs a Server which other Clients can connect to.
 
 Usage:
 ```csharp
-NetworkingManager.singleton.StartServer(myNetworkConfig);
+NetworkingManager.singleton.StartServer();
 ```
