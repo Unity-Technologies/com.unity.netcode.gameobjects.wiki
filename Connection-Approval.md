@@ -20,7 +20,7 @@ private void ApprovalCheck(byte[] connectionData, int connectionId, Action<int, 
 ## Connection data
 The connectionData parameter is any custom data of your choice that the client should send to the server. Usually, this should be some sort of ticket, room password or similar that will decide if a connection should be approved or not. The connectionData is specified on the Client side in the NetworkingConfiguration supplied when connecting. Example:
 ```csharp
-NetworkingManager.singleton.NetworkConfig.ConnectionData.System.Text.Encoding.ASCII.GetBytes("room password");
+NetworkingManager.singleton.NetworkConfig.ConnectionData = System.Text.Encoding.ASCII.GetBytes("room password");
 NetworkingManager.singleton.StartClient();
 ```
 The ConnectionData will then be passed to the server and it will decide if the client will be approved or not.
