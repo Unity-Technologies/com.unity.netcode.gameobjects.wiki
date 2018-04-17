@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
-To get started with the MLAPI, you first need the DLL. Either compile it on your own or use the prebuilt binaries found [here](https://github.com/TwoTenPvP/MLAPI/releases).
+To get started with the MLAPI. You need to install the library. The easiest way is to use the Editor installer. Simply download the MLAPI_Editor unity package from the [here](https://github.com/TwoTenPvP/MLAPI/releases). Then select the version you wish to use and press install.
 
 Once imported into the Unity Engine, you will be able to use the components that it offers. To get started, you need a GameObject with the NetworkingManager component. Once you have that, use the Initializing the library articles to continue.
 
