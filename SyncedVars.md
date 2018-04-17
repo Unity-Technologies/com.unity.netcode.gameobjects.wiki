@@ -44,3 +44,16 @@ Each NetworkedObject controls the NetworkedBehaviours that's child of it. You ca
 
 The ORDER of the NetworkedBehaviours needs to be the same across all projects (if you use different ones).
 The order is the order the NetworkedBehaviours gets reported by the GetComponentsInChildren method. The SyncedVar fields also needs to have the same NAMES. The fields gets sorted by their name.
+
+## Hooks
+SyncedVars can have "hooks". This is a method that will get invoked after a syncedVar value has been changed. Simply pass the MethodName of the method to invoke in the attribute.
+```csharp
+[SyncedVar(hook = "MyMethod")]
+```
+## Target
+SyncedVars can be "targeted". This means that the SyncedVar will only be sent to the client that owns a certain object. This will drastically save bandwidth for variables that doesn't need to be synced to everyone. It does however have a performance cost when syncing targeted SyncedVars, this is because two Sync messages has to be created for every NetworkedBehaviour. One for non owners that only contains SyncedVars are not targeted. And one including every dirty field. This cost is however very minor.
+
+Usage:
+```csharp
+[SyncedVar(target = true)]
+```
