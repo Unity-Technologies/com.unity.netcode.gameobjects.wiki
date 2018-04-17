@@ -1,7 +1,7 @@
 # Getting Started
 * [Getting Started](https://github.com/TwoTenPvP/MLAPI/wiki/Getting-Started)
 * [Library Initialization](https://github.com/TwoTenPvP/MLAPI/wiki/Library-Initialization)
-* [Networking Configuration](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingConfiguration)
+* [NetworkConfig](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkConfig)
 * [Connection Approval](https://github.com/TwoTenPvP/MLAPI/wiki/Connection-Approval)
 # The Basics
 * [Object Spawning](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Spawning)
