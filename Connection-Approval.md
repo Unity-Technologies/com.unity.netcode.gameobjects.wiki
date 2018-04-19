@@ -9,7 +9,7 @@ private void Setup()
     NetworkingManager.singleton.StartHost();
 }
 
-private void ApprovalCheck(byte[] connectionData, int connectionId, Action<int, bool, Vector3, Quaternion> callback)
+private void ApprovalCheck(byte[] connectionData, uint clientId, Action<int, bool, Vector3, Quaternion> callback)
 {
     //Your logic here
     bool approve = false;
