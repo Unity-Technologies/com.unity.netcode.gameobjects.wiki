@@ -9,12 +9,12 @@ private void Setup()
     NetworkingManager.singleton.StartHost();
 }
 
-private void ApprovalCheck(byte[] connectionData, uint clientId, Action<int, bool, Vector3, Quaternion> callback)
+private void ApprovalCheck(byte[] connectionData, uint clientId, Action<uint, bool, Vector3, Quaternion> callback)
 {
     //Your logic here
     bool approve = false;
     //If approve is true, the connection gets added. If it's false. The client gets disconnected
-    callback(connectionId, approve, positionToSpawnAt, rotationToSpawnWith);
+    callback(clientId, approve, positionToSpawnAt, rotationToSpawnWith);
 }
 ```
 ## Connection data
