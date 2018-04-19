@@ -1,5 +1,6 @@
 ![](https://i.imgur.com/d0amtqs.png)
 To get started with the MLAPI. You need to install the library. The easiest way is to use the Editor installer. Simply download the MLAPI_Installer unity package from the [here](https://github.com/TwoTenPvP/MLAPI/releases). Then press window at the top of your editor and select MLAPI. Once in the MLAPI window, select the version you wish to use and press install.
+![Video showing the install process](https://i.imgur.com/fx6BYFD.gifv)
 
 ![Image showing the Editor script](https://i.imgur.com/kuRibFa.png)
 
