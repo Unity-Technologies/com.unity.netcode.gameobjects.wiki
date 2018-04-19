@@ -11,9 +11,8 @@ _If you are willing to sacrifice another byte of overhead, you can up this limit
 `
         Bool,
         Byte,
-        Char,
         Double,
-        Single*,
+        Single,
         Int,
         Long,
         SByte,
@@ -24,19 +23,32 @@ _If you are willing to sacrifice another byte of overhead, you can up this limit
         String,
         Vector3,
         Vector2,
-        Quaternion,
-        ByteArray
+        Quaternion,	
+        BoolArray,
+        ByteArray,
+        DoubleArray,
+        SingleArray,
+        IntArray,
+        LongArray,
+        SByteArray,
+        ShortArray,
+        UIntArray,
+        ULongArray,
+        UShortArray,
+        StringArray,
+        Vector3Array,
+        Vector2Array,
+        QuaternionArray
 `
-
-_* A single is another name for a float (Single precision floating point value)_
 
 ### Notes
 * Quaternion's are sent as the X,Y,Z components of the eulerAngles to save space. (3 floats)
 * Vector3's are sent as X,Y,Z (3 floats)
 * Vector2's are sent as X,Y (2 floats)
-* Byte Arrays have two extra bytes sent once it's synced. 
-* Byte Arrays have the whole byte array is synced and not just the changes.
-* Byte Arrays have a size limit of 65536 bytes.
+* Arrays have two extra bytes sent once it's synced. They are encoded as varints. 
+* Arrays have the whole array is synced and not just the changes.
+* Arrays have a size limit of 65536 bytes.
+* Arrays are only supported in version v1.0.2 and later with the exception of byte array.
 
 Each NetworkedObject controls the NetworkedBehaviours that's child of it. You can not add, remove or reorder the NetworkedBehaviours of an NetworkedObject. You can however add NetworkedObjects as child of other NetworkedObjects and thus new NetworkedBehaviours can be added. 
 
