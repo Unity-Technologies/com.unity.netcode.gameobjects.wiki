@@ -5,14 +5,14 @@ However, when ConnectionApproval is true you are also required to provide a call
 ```csharp
 private void Setup() 
 {
-    NetworkingManager.singleton.NetworkConfig.ConnectionApprovalCallback = ApprovalCheck;
+    NetworkingManager.singleton.ConnectionApprovalCallback = ApprovalCheck;
     NetworkingManager.singleton.StartHost();
 }
 
 private void ApprovalCheck(byte[] connectionData, uint clientId, Action<uint, bool, Vector3, Quaternion> callback)
 {
     //Your logic here
-    bool approve = false;
+    bool approve = true;
     //If approve is true, the connection gets added. If it's false. The client gets disconnected
     callback(clientId, approve, positionToSpawnAt, rotationToSpawnWith);
 }
