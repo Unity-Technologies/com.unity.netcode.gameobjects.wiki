@@ -22,7 +22,7 @@ How many messages at max will be processed every recieve tick. This is to preven
 #### SendTickrate 
 How many times per second the pending messages will be sent off. If this value is less than or equal to 0, it will send all the pending messages every frame.
 #### EventTickrate 
-How many times per second the MLAPI events will run. This includes SyncVar dirty checks and Lag compensation tracking. If this value is less than or equal to 0, it will run the events every frame. This increases lag compensation precision.
+How many times per second the MLAPI events will run. This includes SyncVar dirty checks and Lag compensation tracking. This increases lag compensation precision.
 #### MaxConnections 
 The maximum amount of connections (clients) the Transport can handle.
 #### Port 
