@@ -4,6 +4,9 @@ To get started with the MLAPI. You need to install the library. The easiest way 
 
 Once imported into the Unity Engine, you will be able to use the components that it offers. To get started, you need a GameObject with the NetworkingManager component. Once you have that, use the Initializing the library articles to continue.
 
+
+If you are comming from the Unity HLAPI and want to transfer your project. The MLAPI supports an alternative messaging that replicates the one of the HLAPI. See [this](https://github.com/TwoTenPvP/MLAPI/wiki/Attribute-Message-System) wiki article.
+
 **Important note**
 
 _The wiki, API references, readme and other documentation like information is not updated on a per commit basis. They are being updated on a per release basis. Thus using in development features on the master branch is not discouraged but there might not be any documentation except the commit messages._
