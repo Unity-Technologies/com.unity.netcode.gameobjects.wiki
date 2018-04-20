@@ -10,6 +10,7 @@
 * [Scene Management](https://github.com/TwoTenPvP/MLAPI/wiki/Scene-Management)
 * [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 * [Differences from HLAPI](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
+* [Command & Rpc](https://github.com/TwoTenPvP/MLAPI/wiki/Attribute-Message-System)
 # Components
 * [Core Components](https://github.com/TwoTenPvP/MLAPI/wiki/Core-Components)
   * [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
