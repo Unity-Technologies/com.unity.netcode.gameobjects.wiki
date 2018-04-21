@@ -4,6 +4,7 @@
 * [NetworkConfig](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkConfig)
 * [Connection Approval](https://github.com/TwoTenPvP/MLAPI/wiki/Connection-Approval)
 # The Basics
+* [Message System](https://github.com/TwoTenPvP/MLAPI/wiki/Message-System)
 * [Object Spawning](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Spawning)
 * [SyncedVars](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
 * [Targeted Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
