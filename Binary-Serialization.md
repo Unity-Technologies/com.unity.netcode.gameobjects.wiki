@@ -44,3 +44,13 @@ The supported data types and their sizes are listed below
         QuaternionArray
 `
 
+You can also do serialization as part of your message
+```csharp
+SendToServer<MyClass>("OnMyClass", "MyChannel", myClassInstance);
+
+private void OnMyClass(uint clientId, byte[] data)
+{
+    MyClass myClassInstance = DeserializeMessage(data);
+    //Do something with myClassInstance
+}
+```
