@@ -12,6 +12,8 @@
 * [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 * [Differences from HLAPI](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
 * [Command & Rpc](https://github.com/TwoTenPvP/MLAPI/wiki/Attribute-Message-System)
+* [Observer](https://github.com/TwoTenPvP/MLAPI/wiki/Observer)
+* [Object Ownership](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Ownership)
 # Components
 * [Core Components](https://github.com/TwoTenPvP/MLAPI/wiki/Core-Components)
   * [NetworkingManager](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkingManager)
