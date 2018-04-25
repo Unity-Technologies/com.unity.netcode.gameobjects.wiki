@@ -56,7 +56,12 @@ Each NetworkedObject controls the NetworkedBehaviours that's child of it. You ca
 
 The ORDER of the NetworkedBehaviours needs to be the same across all projects (if you use different ones).
 The order is the order the NetworkedBehaviours gets reported by the GetComponentsInChildren method. The SyncedVar fields also needs to have the same NAMES. The fields gets sorted by their name.
+## Sync
+#### Sync behaviour
+On every NetworkedBehaviour there is a SyncedVarDelay that can be adjusted. The SyncedVarDelay is the delay between SyncedVar checks. A SyncedVar check has multiple stages. The first one is dirty marking. Each field can be "dirty". If a field is dirty, it means it needs to be synced. After the fields have been marked, every dirty field is synced. Note that this is the most basic behaviour, certain internal parts work slightly differently to work with for example the observer system. For that, each SyncedVar has a list of "observer dirty" clients, clients that are dirty because they were not observing the last sync. If the SyncVarDelay is set to a negative value, a sync will only happend when the object is created.
 
+#### First Sync
+The first sync happends during object spawn, this is to ensure that all syncedVars are ready to be used on clients straight away when a object gets spawned. This initial sync will happend even if SyncDelay is negative.
 ## Hooks
 SyncedVars can have "hooks". This is a method that will get invoked after a syncedVar value has been changed. Simply pass the MethodName of the method to invoke in the attribute.
 ```csharp
