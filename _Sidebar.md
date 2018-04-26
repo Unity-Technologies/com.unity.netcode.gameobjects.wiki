@@ -30,5 +30,6 @@
 * [Binary Serialization](https://github.com/TwoTenPvP/MLAPI/wiki/Binary-Serialization)
 * [BitWriter & BitReader](https://github.com/TwoTenPvP/MLAPI/wiki/BitWriter-&-BitReader)
 * [Custom Transports](https://github.com/TwoTenPvP/MLAPI/wiki/Custom-Transports)
+* [Optimization](https://github.com/TwoTenPvP/MLAPI/wiki/Optimization)
 # Misc
 * [Roadmap](https://github.com/TwoTenPvP/MLAPI/wiki/Roadmap)
