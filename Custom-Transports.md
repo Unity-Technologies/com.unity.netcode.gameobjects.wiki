@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
-The MLAPI supports custom UDP transports, there are two transports by default. UNET and LiteNetLib. If you are using UNET, you don't need the LiteNetLib dll. You do however need it if you are using the LiteNetLib library. You can also write custom transports.
+The MLAPI supports custom transports. It uses UNET by default. You can also write custom transports. The MLAPI has a LiteNetLib transport example you can use (See the SampleTransports folder), or write your own one. 
 
 To do so, you need a class implementing the IUDPTransport interface. The flow works like this
 
