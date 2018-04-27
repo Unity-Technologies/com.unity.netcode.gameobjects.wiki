@@ -10,3 +10,18 @@ From testing, the BitWriter usually produces an output that is 5.7 times smaller
 The BitWriter has to be disposed. Make sure to use "using" clause when using the BitWriter. If you have more than 10 non disposed BitWriters, the ones created after the 10th are going to be significantly slower when calling the Write methods.
 
 The BitWriter & BitReader is also available for library users to use and it's strongly suggested for the space savings it offers.
+
+## Sample
+```csharp
+using (BitWriter writer = BitWriter.Get())
+{
+    writer.WriteUInt(10U);
+    byte[] data = writer.Finalize();
+
+    using (BitReader reader = BitReader.Get(data))
+    {
+        uint val = reader.ReadUInt();
+        //val == 10
+    }
+}
+```
