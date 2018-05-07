@@ -33,3 +33,4 @@
 * [Optimization](https://github.com/TwoTenPvP/MLAPI/wiki/Optimization)
 # Misc
 * [Roadmap](https://github.com/TwoTenPvP/MLAPI/wiki/Roadmap)
+* [Limitations](https://github.com/TwoTenPvP/MLAPI/wiki/Limitations)
