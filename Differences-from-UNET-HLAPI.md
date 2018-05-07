@@ -13,6 +13,6 @@ private void OnMyMessageRecieved(uint clientId, byte[] data)
 }
 ```
 * Static scene objects need to be spawnable prefabs
-* Each NetworkedBehaviour can have 255 SyncedVar's instead of 32
+* ~Each NetworkedBehaviour can have 255 SyncedVar's instead of 32~ versions > v1.1.1 has no limit
 * The MLAPI handles scene mangement differently, the HLAPI destroys and recreates networked objects after a full scene switch. The MLAPI loads the new scene additivley, then moves networkedObjects from the old scene to the new scene and lastly unloads the old scene, thus destroying the old objects.
 * If sceneManagement is enabled, every scene used has to be registered as a networkedScene.
