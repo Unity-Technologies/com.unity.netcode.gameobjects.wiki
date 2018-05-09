@@ -14,10 +14,12 @@ This feature is well suited for things like projectiles spawned by a client. It 
 
 ### Run without Unity
 The ability to run the MLAPI without Unity. This would allow for lightweight servers.
+
+
 ### CI autobuilt DLL's from master branch
-This is currently being worked on (7th May 2018), the current problem is that we depend on the UnityEngine.dll
-The licencing allows you to freely distribute "runtime portions" of Unity "solely as embedded or incorporated into your Project Content" where "Project Content" is defined as "games, applications, software or other content that you develop with the Unity Software". This is where the MLAPI falls short. The MLAPI is not created using the Unity software, thus the current licencing does not allow for the UnityEngine.dll to be distributed to the CI server by me. 
+~~This is currently being worked on (7th May 2018), the current problem is that we depend on the UnityEngine.dll
+The licencing allows you to freely distribute "runtime portions" of Unity "solely as embedded or incorporated into your Project Content" where "Project Content" is defined as "games, applications, software or other content that you develop with the Unity Software". This is where the MLAPI falls short. The MLAPI is not created using the Unity software, thus the current licencing does not allow for the UnityEngine.dll to be distributed to the CI server by me.~~
 
-See 2.1 for restrictions https://unity3d.com/legal/terms-of-service/software#section-2-restrictions
+~~See 2.1 for restrictions https://unity3d.com/legal/terms-of-service/software#section-2-restrictions~~
 
-See 8.5 for "Project Content" defenition https://unity3d.com/legal/terms-of-service/software#section-8-definitions
+~~See 8.5 for "Project Content" defenition https://unity3d.com/legal/terms-of-service/software#section-8-definitions~~
