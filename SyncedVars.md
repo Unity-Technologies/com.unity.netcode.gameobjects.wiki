@@ -4,8 +4,9 @@ SyncedVar's are a really powerful feature in the MLAPI. They originate from the 
 Any variable that is marked with the [SyncedVar] attribute and that is a part of a NetworkedBehaviour will be automatically replicated from the Server to Clients. 
 
 ### Limitations
-* Have no more than 255 SyncedVars per NetworkedBehaviour
-_If you are willing to sacrifice another byte of overhead, you can up this limit to 65536. Open an issue if you need this_
+* ~~Have no more than 255 SyncedVars per NetworkedBehaviour
+_If you are willing to sacrifice another byte of overhead, you can up this limit to 65536. Open an issue if you need this_~~
+v1.2.0 has no limit
 * Have no more than 65536 NetworkedBehaviours per NetworkedObject
 * SyncedVars can only Sync these types as of now. But new ones can be added super easily. Open an issue if you need a type added.
 `
