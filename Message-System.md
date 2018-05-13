@@ -23,4 +23,4 @@ int handlerId = RegisterMessageHandler("MyCustomMessageName", OnReceiveMyCustomM
 DeregisterMessageHandler("MyCustomMessageName", handlerId);
 ```
 
-It's worth noting that you rarley need to deregister the message handler yourself. It's handled by the MLAPI automatically when objects are destroyed etc. But if you manually need to do it, you can.
+It's worth noting that you rarley need to deregister the message handler yourself. It's handled by the MLAPI automatically when objects are destroyed etc. But if you manually need to do it, you can. The exception is when registering message handlers on non NetworkedBehaviour's, those always have to be registered.
