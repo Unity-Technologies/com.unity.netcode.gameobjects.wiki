@@ -8,7 +8,7 @@ Any variable that is marked with the [SyncedVar] attribute and that is a part of
 _If you are willing to sacrifice another byte of overhead, you can up this limit to 65536. Open an issue if you need this_~~
 v1.2.0 has no limit
 * Have no more than 65536 NetworkedBehaviours per NetworkedObject
-* SyncedVars can only Sync these types as of now. But new ones can be added super easily. Open an issue if you need a type added.
+* ~~SyncedVars can only Sync these types as of now. But new ones can be added super easily. Open an issue if you need a type added.
 `
         Bool,
         Byte,
@@ -40,16 +40,20 @@ v1.2.0 has no limit
         Vector3Array,
         Vector2Array,
         QuaternionArray
-`
+`~~
+As of v1.2.2, any type can be used as long as it's a struct, class, primitive or an array. For classes and structs, they are passed through the BinarySerializer thus they are flattened out. Each struct is treated as it's own "thing". Chaning a field on a struct will cause the whole struct to resync. If you don't want a specific field to be synced in your struct or class. Use the BinaryIgnore attribute.
 
 ### Notes
 * Quaternion's are sent as the X,Y,Z components of the eulerAngles to save space. (3 floats)
 * Vector3's are sent as X,Y,Z (3 floats)
 * Vector2's are sent as X,Y (2 floats)
-* Arrays have two extra bytes sent once it's synced. They are encoded as varints. 
-* Arrays have the whole array is synced and not just the changes.
+* ~~Arrays have two extra bytes sent once it's synced. They are encoded as varints~~
+* ~~Arrays have the whole array is synced and not just the changes~~
+* Arrays in v.1.2.3 and later work very differently from earlier versions. If they are purley single dimension (I.E there is no other array above them. See * below) each time you Resize an array it will be completley resynced, the whole array will be resent. However, if you just change values on the array, only that value will be resent along with a few extra bits (not bytes) to work as a dirty mask for the array.
 * Arrays have a size limit of 65536 bytes.
 * Arrays are only supported in version v1.0.2 and later with the exception of byte array.
+
+*_If you have an array of structs, where each struct contains an array. That array will not have diff sending enabled as it's not the root array_
 
 Each NetworkedObject controls the NetworkedBehaviours that's child of it. You can not add, remove or reorder the NetworkedBehaviours of an NetworkedObject. You can however add NetworkedObjects as child of other NetworkedObjects and thus new NetworkedBehaviours can be added. 
 
@@ -77,3 +81,5 @@ Usage:
 ```csharp
 [SyncedVar(target = true)]
 ```
+## Performance
+The SyncedVar system is built using reflection and lots of boxing, it can therefor be very slow compared to weaver based implementations. It's recommended to really think about the syncDelay value for this reason, to prevent unneccecary checking by reflecftion and boxing. Values that are updated very frequently, ex positions are therefor better suited for the message system.
