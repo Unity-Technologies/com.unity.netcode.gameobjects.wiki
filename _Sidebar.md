@@ -31,6 +31,7 @@
 * [BitWriter & BitReader](https://github.com/TwoTenPvP/MLAPI/wiki/BitWriter-&-BitReader)
 * [Custom Transports](https://github.com/TwoTenPvP/MLAPI/wiki/Custom-Transports)
 * [Optimization](https://github.com/TwoTenPvP/MLAPI/wiki/Optimization)
+* [Network Profiler Window](https://github.com/TwoTenPvP/MLAPI/wiki/NetworkProfiler-Editor-Window)
 # Misc
 * [Roadmap](https://github.com/TwoTenPvP/MLAPI/wiki/Roadmap)
 * [Limitations](https://github.com/TwoTenPvP/MLAPI/wiki/Limitations)
