@@ -22,4 +22,18 @@ The licencing allows you to freely distribute "runtime portions" of Unity "solel
 
 ~~See 2.1 for restrictions https://unity3d.com/legal/terms-of-service/software#section-2-restrictions~~
 
-~~See 8.5 for "Project Content" defenition https://unity3d.com/legal/terms-of-service/software#section-8-definitions~~
+~~See 8.5 for "Project Content" definition https://unity3d.com/legal/terms-of-service/software#section-8-definitions~~
+
+### SpawnPlayerObject API
+A method to Spawn a player object to a client that currently has no player object.
+### ChangePlayerObject API
+A method to change the current player object from the current player object to a spawned object
+### DestroyPlayerObject API
+A method to destroy the current player object
+### Per Player Prefab
+### Object UnSpawn
+### Spawn Payload
+### Test Lib With Disabled Components
+(Components as in HandleObjectSpawn, Scene Management etc)
+### Complex Observer Exampel
+### Update Protocol Spec
