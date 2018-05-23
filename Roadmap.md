@@ -35,5 +35,5 @@ A method to destroy the current player object
 ### Spawn Payload
 ### Test Lib With Disabled Components
 (Components as in HandleObjectSpawn, Scene Management etc)
-### Complex Observer Exampel
+### Complex Observer Example
 ### Update Protocol Spec
