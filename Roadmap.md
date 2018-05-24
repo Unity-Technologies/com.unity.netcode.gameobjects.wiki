@@ -38,3 +38,5 @@ A method to destroy the current player object
 ### Complex Observer Example
 ### Update Protocol Spec
 ### Host Migration
+### Change Default Transport
+The UNET Transport is not reliable. It has wierd querks. Timeouts are for example not concidered a DisconnectEvent but rather a error. A different transport that is more reliable should be chosen. Lidgren, LiteNetLib or ENet is what will probably be replacing UNET.
