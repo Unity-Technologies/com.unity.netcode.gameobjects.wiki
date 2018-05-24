@@ -37,3 +37,4 @@ A method to destroy the current player object
 (Components as in HandleObjectSpawn, Scene Management etc)
 ### Complex Observer Example
 ### Update Protocol Spec
+### Host Migration
