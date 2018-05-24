@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/d0amtqs.png)
 The MLAPI roadmap is where features that are planned are listed. They are not guaranteed to be implemented. But they are at least considered to be added. If you need ETA's or have any other questions, feel free to open an issue on GitHub.
 
-### Command & RPC attribute alternatives
+### ~~Command & RPC attribute alternatives~~
 _This was implemented in v1.0.3_
 
 ~~The MLAPI's messaging is more advanced than the Unity HLAPI's Command & RPC messaging system. However, the Command & RPC attributes can be handy for convenience and for porting the project. The plan is to include MLAPI equivalents. Since we don't have a weaver you won't be able to invoke them straight away. Instead, the plan is to have an alternative to the Send methods called something like "RemoteExecute" with the parameter of a string. You can then invoke it and give it a MessageType as the parameter, the MLAPI will then invoke methods with a matching name and attribute. For compatibility, the MLAPI will automatically enforce authority and targeting just like the HLAPI does automatically, but are optional by default in the MLAPI.~~
@@ -16,7 +16,7 @@ This feature is well suited for things like projectiles spawned by a client. It 
 The ability to run the MLAPI without Unity. This would allow for lightweight servers.
 
 
-### CI autobuilt DLL's from master branch
+### ~~CI autobuilt DLL's from master branch~~
 ~~This is currently being worked on (7th May 2018), the current problem is that we depend on the UnityEngine.dll
 The licencing allows you to freely distribute "runtime portions" of Unity "solely as embedded or incorporated into your Project Content" where "Project Content" is defined as "games, applications, software or other content that you develop with the Unity Software". This is where the MLAPI falls short. The MLAPI is not created using the Unity software, thus the current licencing does not allow for the UnityEngine.dll to be distributed to the CI server by me.~~
 
@@ -24,7 +24,7 @@ The licencing allows you to freely distribute "runtime portions" of Unity "solel
 
 ~~See 8.5 for "Project Content" definition https://unity3d.com/legal/terms-of-service/software#section-8-definitions~~
 
-### SpawnPlayerObject API
+### ~~SpawnPlayerObject API~~
 A method to Spawn a player object to a client that currently has no player object.
 ### ChangePlayerObject API
 A method to change the current player object from the current player object to a spawned object
