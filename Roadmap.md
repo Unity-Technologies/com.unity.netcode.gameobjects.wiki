@@ -39,4 +39,6 @@ A method to destroy the current player object
 ### Update Protocol Spec
 ### Host Migration
 ### Change Default Transport
-The UNET Transport is not reliable. It has wierd querks. Timeouts are for example not concidered a DisconnectEvent but rather a error. A different transport that is more reliable should be chosen. Lidgren, LiteNetLib or ENet is what will probably be replacing UNET.
+The UNET Transport is not reliable. It has weird quirks. Timeouts are for example not considered a DisconnectEvent but rather an error. A different transport that is more reliable should be chosen. Lidgren, LiteNetLib or ENet is what will probably be replacing UNET.
+# Code Weaver
+Certain runtime reflection operations are heavy, especially the ones that come with object boxing. The SyncedVar system is mostly affected by this. An approach similar to the HLAPI is prefered. https://blogs.unity3d.com/2014/05/29/unet-syncvar/
