@@ -6,6 +6,7 @@
 # The Basics
 * [Message System](https://github.com/TwoTenPvP/MLAPI/wiki/Message-System)
 * [Object Spawning](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Spawning)
+* [Modularity](https://github.com/MidLevel/MLAPI/wiki/Modularity)
 * [SyncedVars](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
 * [Targeted Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
 * [Scene Management](https://github.com/TwoTenPvP/MLAPI/wiki/Scene-Management)
