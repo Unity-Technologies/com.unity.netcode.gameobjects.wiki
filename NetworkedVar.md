@@ -1,0 +1,19 @@
+![](https://i.imgur.com/d0amtqs.png)
+NetworkedVar is the way data can be synchronized between peers in abstracted ways. The data can be custom containers and complex structures such as inventory structs.
+
+By default, the MLAPI comes with 3 different containers. SyncedList, SyncedDictionary and NetworkedVar. The NetworkedVar container is built to store simple data types such as floats and ints. The List & Dictionary implementations are wrappers around the .NET equivalents. They are event-driven and have a list of events to be synced. The default implementations come with lot's of flexibility in terms of settings. Containers can be setup to sync Client To Server, Server To Client or Bidirectional. It can also be set to target specific clients using custom delegates.
+
+Since the NetworkedVar container is a wrapper container around the value, the value has be accessed via the .Value property.
+
+To create your own NetworkedVar container, simply create a class with the INetworkedVar interface and declare it as a field of a NetworkedBehaviour. To learn how to write your own containers for more complex structures, see the NetworkedVar implementation. To learn how to do custom delta encoding on complex structures. See the SyncedDictionary and SyncedLIst implementations.
+
+
+### Example
+```csharp
+private NetworkedVar<float> myFloat = new NetworkedVar(5);
+
+void MyUpdate()
+{
+    myFloat.Value += 30;
+}
+```
