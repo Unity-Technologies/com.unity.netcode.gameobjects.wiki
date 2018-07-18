@@ -1,4 +1,6 @@
 ![](https://i.imgur.com/d0amtqs.png)
+## SyncedVars have been removed in versions after v1.3.3
+
 SyncedVar's are a really powerful feature in the MLAPI. They originate from the HLAPI and inspiration is taken from there. They do however have fewer limitations in the MLAPI.
 
 Any variable that is marked with the [SyncedVar] attribute and that is a part of a NetworkedBehaviour will be automatically replicated from the Server to Clients. 
