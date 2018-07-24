@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
-The MLAPI allows users to make objects "owned" by clients. This feature has no impact on the library and is only a convenience for library users. (The exception is the Prototype components as they are on the same "level" as user code).
+Each NetworkedObject is be owned by a specific client. This can be any client or the server.
 
 Giving ownership of an object can be done like this
 ```csharp
