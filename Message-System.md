@@ -7,25 +7,6 @@ RPC messages are the most common and easy to use type of message. There are two 
 #### Modes
 The RPC methods can be used in two "modes". One is a performance mode where the code is a bit larger but it offers better performance. The other mode is the convenience mode. **The only difference between the two is that the convenience mode boxes all the values on the sender and receiver. If you don't know what that means, use the convenience mode otherwise you are most likley wasting your time.** The performance mode is designed for 100% performance as the MLAPI's goal is to be a general purpose networking library that is not to limit the games capabilities.
 
-#### Multi project setups
-The MLAPI is designed to work with multiple different Unity projects talking to each other. Ex, dedicated server project. One possibility is to create dummy rpc methods on the sender. But it's also possible to replace the method reference with a string containing the name of the method. Like this:
-
-```csharp
-InvokeClientRpcOnEveryone(MyClientRPC, Random.Range(-50, 50)); //Instead of this
-InvokeClientRpcOnEveryone("MyClientRPC", Random.Range(-50, 50)); //This
-```
-Both will work the same way, but the bottom one obviously can't do type checking, thus the first one is recommended for single project.
-
-#### Targeting
-The Invoke methods can ONLY invoke RPC's that are on the same instance. This does not work:
-```csharp
-InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod, myInt);
-```
-Instead, this can be done:
-```csharp
-MyOtherNetworkedBehaviour.MyRPCMethod.InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod.InvokeClientRpc, myInt);
-```
-
 #### Ownership Checking
 By default, ServerRPC's can only be called if the local client owns the object the ServerRPC sits on. This can be disabled like this:
 ```csharp
@@ -117,6 +98,27 @@ private void MyClientRPC(uint clientId, Stream stream) //This signature is REQUI
     Debug.Log("This method ran on the client upon the request of the server");
 }
 ```
+
+
+#### Multi project setups
+The MLAPI is designed to work with multiple different Unity projects talking to each other. Ex, dedicated server project. One possibility is to create dummy rpc methods on the sender. But it's also possible to replace the method reference with a string containing the name of the method. Like this:
+
+```csharp
+InvokeClientRpcOnEveryone(MyClientRPC, Random.Range(-50, 50)); //Instead of this
+InvokeClientRpcOnEveryone("MyClientRPC", Random.Range(-50, 50)); //This
+```
+Both will work the same way, but the bottom one obviously can't do type checking, thus the first one is recommended for single project.
+
+#### Targeting
+The Invoke methods can ONLY invoke RPC's that are on the same NetworkedBehaviour instance as the Invoke method. This does not work:
+```csharp
+InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod, myInt);
+```
+Instead, this can be done:
+```csharp
+MyOtherNetworkedBehaviour.MyRPCMethod.InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod.InvokeClientRpc, myInt);
+```
+
 
 ## Custom Messages
 If you don't want to use the MLAPI's messaging. You don't have to. You can use a thin layer called "Custom Messages" (these can be used in combinaton with RPC messages aswell). Custom messages allows you to implement your own behaviour and add custom targeting etc.
