@@ -39,4 +39,4 @@
 * [~SyncedVars~](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
 * [~Targeted Messages~](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
 * [~Differences from HLAPI~](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
-* [Binary Serialization](https://github.com/TwoTenPvP/MLAPI/wiki/Binary-Serialization)
+* [~Binary Serialization~](https://github.com/TwoTenPvP/MLAPI/wiki/Binary-Serialization)
