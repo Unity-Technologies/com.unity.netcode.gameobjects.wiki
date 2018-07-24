@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
-## SyncedVars have been removed in versions after v1.3.3
+## This documentation is outdated.
 
 SyncedVar's are a really powerful feature in the MLAPI. They originate from the HLAPI and inspiration is taken from there. They do however have fewer limitations in the MLAPI.
 
