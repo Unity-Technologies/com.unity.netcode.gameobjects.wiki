@@ -24,7 +24,6 @@
 * [Encryption](https://github.com/TwoTenPvP/MLAPI/wiki/Message-Encryption)
 * [Networked Object Pooling](https://github.com/TwoTenPvP/MLAPI/wiki/Networked-Object-Pooling)
 * [Lag Compensation](https://github.com/TwoTenPvP/MLAPI/wiki/Lag-Compensation)
-* [Binary Serialization](https://github.com/TwoTenPvP/MLAPI/wiki/Binary-Serialization)
 * [BitWriter & BitReader](https://github.com/TwoTenPvP/MLAPI/wiki/BitWriter-&-BitReader)
 * [Custom Transports](https://github.com/TwoTenPvP/MLAPI/wiki/Custom-Transports)
 * [Optimization](https://github.com/TwoTenPvP/MLAPI/wiki/Optimization)
@@ -40,3 +39,4 @@
 * [~SyncedVars~](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
 * [~Targeted Messages~](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
 * [~Differences from HLAPI~](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
+* [Binary Serialization](https://github.com/TwoTenPvP/MLAPI/wiki/Binary-Serialization)
