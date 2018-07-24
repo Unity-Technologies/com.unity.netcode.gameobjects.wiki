@@ -7,14 +7,9 @@
 * [Message System](https://github.com/TwoTenPvP/MLAPI/wiki/Message-System)
 * [Object Spawning](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Spawning)
 * [Modularity](https://github.com/MidLevel/MLAPI/wiki/Modularity)
-* [~SyncedVars~](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
 * [NetworkedVar](https://github.com/MidLevel/MLAPI/wiki/NetworkedVar)
-* [Targeted Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
 * [Scene Management](https://github.com/TwoTenPvP/MLAPI/wiki/Scene-Management)
-* [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 * [Differences from HLAPI](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
-* [Command & Rpc](https://github.com/TwoTenPvP/MLAPI/wiki/Attribute-Message-System)
-* [~Observer~](https://github.com/TwoTenPvP/MLAPI/wiki/Observer)
 * [Object Ownership](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Ownership)
 # Components
 * [Core Components](https://github.com/TwoTenPvP/MLAPI/wiki/Core-Components)
@@ -39,3 +34,9 @@
 # Misc
 * [Roadmap](https://github.com/TwoTenPvP/MLAPI/wiki/Roadmap)
 * [Limitations](https://github.com/TwoTenPvP/MLAPI/wiki/Limitations)
+# Legacy
+* [~Observer~](https://github.com/TwoTenPvP/MLAPI/wiki/Observer)
+* [Command & Rpc](https://github.com/TwoTenPvP/MLAPI/wiki/Attribute-Message-System)
+* [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
+* [~SyncedVars~](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
+* [Targeted Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
