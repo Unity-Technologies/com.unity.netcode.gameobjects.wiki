@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
+## This documentation is outdated.
 The MLAPI has a built-in binary serializer that serializes and supported fields in structs or classes.
 The serializer comes from [this](https://github.com/TwoTenPvP/ReflectionBinarySerializer) repository. However, as of v1.0.4 the Serializer uses the BitWriter internally thus supports all the types that the BitWriter supports.
 
