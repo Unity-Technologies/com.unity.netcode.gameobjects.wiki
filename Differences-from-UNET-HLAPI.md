@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
+## This documentation is outdated.
 Here are some notable differences between the UNET HLAPI and the MLAPI:
 
 * Messages do not have to be targeted. That is, a non-targeted message will be invoked on every registered handler.
