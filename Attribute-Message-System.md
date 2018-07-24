@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
+## This documentation is outdated.
 The MLAPI has an alternative messaging system very similar to the HLAPI. **This messaging system is not recommended, it's less efficient and imposes more restrictions than the normal messaging system. It's only purpose is to allow for quick conversion from the HLAPI to the MLAPI.**
 
 If you have a Unity HLAPI project that uses Command, Rpc and TargetRpc attributes. Here is how you can quickly transfer to the MLAPI attribute message system.
