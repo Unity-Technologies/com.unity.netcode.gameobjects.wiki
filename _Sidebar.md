@@ -35,8 +35,8 @@
 * [Limitations](https://github.com/TwoTenPvP/MLAPI/wiki/Limitations)
 # Legacy
 * [~Observer~](https://github.com/TwoTenPvP/MLAPI/wiki/Observer)
-* [Command & Rpc](https://github.com/TwoTenPvP/MLAPI/wiki/Attribute-Message-System)
-* [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
+* [~Command & Rpc~](https://github.com/TwoTenPvP/MLAPI/wiki/Attribute-Message-System)
+* [~Passthrough Messages~](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 * [~SyncedVars~](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
-* [Targeted Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
-* [Differences from HLAPI](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
+* [~Targeted Messages~](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
+* [~Differences from HLAPI~](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
