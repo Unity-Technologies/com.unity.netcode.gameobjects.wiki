@@ -9,7 +9,6 @@
 * [Modularity](https://github.com/MidLevel/MLAPI/wiki/Modularity)
 * [NetworkedVar](https://github.com/MidLevel/MLAPI/wiki/NetworkedVar)
 * [Scene Management](https://github.com/TwoTenPvP/MLAPI/wiki/Scene-Management)
-* [Differences from HLAPI](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
 * [Object Ownership](https://github.com/TwoTenPvP/MLAPI/wiki/Object-Ownership)
 # Components
 * [Core Components](https://github.com/TwoTenPvP/MLAPI/wiki/Core-Components)
@@ -40,3 +39,4 @@
 * [Passthrough Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Passthrough-Messages)
 * [~SyncedVars~](https://github.com/TwoTenPvP/MLAPI/wiki/SyncedVars)
 * [Targeted Messages](https://github.com/TwoTenPvP/MLAPI/wiki/Targeted-Messages)
+* [Differences from HLAPI](https://github.com/TwoTenPvP/MLAPI/wiki/Differences-from-UNET-HLAPI)
