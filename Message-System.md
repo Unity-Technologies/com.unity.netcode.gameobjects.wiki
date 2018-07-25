@@ -116,7 +116,7 @@ InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod, myInt);
 ```
 Instead, this can be done:
 ```csharp
-MyOtherNetworkedBehaviour.MyRPCMethod.InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod.InvokeClientRpc, myInt);
+MyOtherNetworkedBehaviour.InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod, myInt);
 ```
 
 
