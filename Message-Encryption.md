@@ -17,5 +17,5 @@ if SignKeyExchange is disabled
 * Server sends its public data for the exchange
 * Client receives the server public data for and saves the encryption key
 
-
+### Usage
 To encrypt or decrypt a stream. Use the CryptographyHelper.DecryptStream and CryptographyHelper.EncryptStream methods.
