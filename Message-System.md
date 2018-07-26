@@ -119,6 +119,10 @@ Instead, this can be done:
 MyOtherNetworkedBehaviour.InvokeClientRpc(MyOtherNetworkedBehaviour.MyRPCMethod, myInt);
 ```
 
+#### Host
+When the server has a local client (Host), ServerRPC's can be executed by that client (Even though, technically, he already is the server).
+
+ClientRPC's function the same way. When they are invoked, they are also invoked on the Host. This allows you to write the same code for the host and normal players.
 
 ## Custom Messages
 If you don't want to use the MLAPI's messaging. You don't have to. You can use a thin layer called "Custom Messages" (these can be used in combinaton with RPC messages aswell). Custom messages allows you to implement your own behaviour and add custom targeting etc.
