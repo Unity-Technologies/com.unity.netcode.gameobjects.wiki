@@ -5,7 +5,7 @@ This returns true if this is the player object of our own client.
 ##### isOwner
 This returns true if we own this object.
 ##### isOwnedByServer
-Returns true if this object is not owned by the server.
+Returns true if this object is owned by the server.
 ##### isServer
 Returns true if we are a server.
 ##### isClient
