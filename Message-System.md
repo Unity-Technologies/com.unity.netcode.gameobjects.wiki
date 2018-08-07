@@ -49,6 +49,9 @@ private void MyClientRPC(int number)
 }
 ```
 
+#### Custom Type Arguments
+Custom types can be sent (Classes or Structs) if they implement the IBitWritable interface.
+
 #### Performance Example
 To use the performance mode, the RPC method require the following signature ``void (uint clientId, Stream readStream)`` and the sender is required to use the non generic Stream overload.
 
