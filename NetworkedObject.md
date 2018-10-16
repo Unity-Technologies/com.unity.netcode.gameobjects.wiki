@@ -3,4 +3,4 @@ The NetworkedObject is a fairly simple component. It has no settings. It's a com
 
 If you want to use NetworkedBehaviours. You need a NetworkedObject at the same GameObject or in a parent. Each NetworkedObject has a "netId", a networkId for the GameObject. This is used by many parts of the MLAPI. From the message targeting system to the object spawning.
 
-The components presence should have no performance impact.
+The components presence should have no performance impact as it has to game loop.
