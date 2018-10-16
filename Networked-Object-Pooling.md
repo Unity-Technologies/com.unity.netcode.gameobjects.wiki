@@ -1,6 +1,8 @@
 ![](https://i.imgur.com/d0amtqs.png)
 The MLAPI has built-in support for Object Pooling. This is useful for frequently used objects such as bullets.
 
+_This feature, and it's documentation might be outdated_
+
 
 ### Usage
 Here are some examples of how to use the Object Pooling system. Note that all of the calls can only be used on the server.
