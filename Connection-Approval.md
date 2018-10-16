@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/d0amtqs.png)
-During every new connection the MLAPI performs a handshake on top of the one(s) done by the LLAPI. This is to ensure that the NetworkConfig's match up between the Client and Server. In the NetworkConfigyou can specify to enable ConnectionApproval. 
+During every new connection the MLAPI performs a handshake on top of the one(s) done by the transport. This is to ensure that the NetworkConfig's match up between the Client and Server. In the NetworkConfig you can specify to enable ConnectionApproval. Connection approval will let you decide on a per connection basis if the connection should be allowed.
 
 However, when ConnectionApproval is true you are also required to provide a callback where you put your approval logic inside. (Server only) Example:
 ```csharp
@@ -18,12 +18,12 @@ private void ApprovalCheck(byte[] connectionData, uint clientId, ConnectionAppro
 }
 ```
 ## Connection data
-The connectionData parameter is any custom data of your choice that the client should send to the server. Usually, this should be some sort of ticket, room password or similar that will decide if a connection should be approved or not. The connectionData is specified on the Client side in the NetworkingConfiguration supplied when connecting. Example:
+The connectionData parameter is any custom data of your choice that the client should send to the server. Usually, this should be some sort of ticket, room password or similar that will decide if a connection should be approved or not. The connectionData is specified on the Client side in the NetworkingConfig supplied when connecting. Example:
 ```csharp
 NetworkingManager.singleton.NetworkConfig.ConnectionData = System.Text.Encoding.ASCII.GetBytes("room password");
 NetworkingManager.singleton.StartClient();
 ```
 The ConnectionData will then be passed to the server and it will decide if the client will be approved or not.
 
-#### Note
-_Currently, the ConnectionData is unencrypted. As can be seen on the Planned Features, encryption is on the TODO. In Mono, the ECDiffieHellman classes are not yet implemented. Once I find a good Diffie Hellman implementation, encryption will be finished. All the other classes such as RSA and AES are implemented in Mono. If you know any implementations of DiffieHellman for Mono that uses the MIT licence or similar. Please open an issue on GitHub_
+## Security of connection data
+If Encryption is enabled, the connection handshake with the buffer will be encrypted AND authenticated. (AES-256 encryption and HMAC-SHA-256 authentication). Please note that if the key exchange is not signed, a man in the middle attack can be done.
