@@ -13,7 +13,7 @@ Creating resizable BitStreams allocates a byte array to back it, just like a Mem
 ```csharp
 using (PooledBitStream stream = PooledBitStream.Get())
 {
-    //Do stuff with the Pooled Stream. This stream is reset and ready for use
+    // Do stuff with the Pooled Stream. This stream is reset and ready for use, it will auto resize to fit all your data.
 }
 ```
 
@@ -52,4 +52,19 @@ writer.WriteByteArray(myLargeArray, 1024); //Writes 1024 bytes without any bit a
 reader.ReadBool();
 reader.SkipPadBits();
 reader.ReadByteArray(myOutputArray, 1024);
+```
+
+### Pooled BitReader/Writer
+The writer and reader also has pooled versions to avoid allocating the classes themselves. You might aswell use them.
+
+```csharp
+using (PooledBitReader reader = PooledBitReader.Get(myStreamToReadFrom))
+{
+    // Read here
+}
+
+using (PooledBitWriter writer = PooledBitWriter.Get(myStreamToWriteTo))
+{
+    // Write here
+}
 ```
