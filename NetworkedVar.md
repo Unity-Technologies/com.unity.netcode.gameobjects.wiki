@@ -20,3 +20,6 @@ void MyUpdate()
 
 ### Single Sync Values
 If you want values to be synced only once (at spawn), the built-in containers send rate can be set to a negative value.
+
+## Serialization
+Since the NetworkedVar class is a generic, editor serialization is NOT supported, it's only avalible through editor scripts for viewing the values. To get proper serialization. A clone of the NetworkedVar implementation has to be done for each type you wish to use. Ex: NetworkedVarInt where you replace all the usages of T with int.
