@@ -14,6 +14,7 @@ Custom Tickrate | :heavy_check_mark: | :heavy_multiplication_x:
 Network Time | :heavy_check_mark: | :heavy_multiplication_x:
 Synced / Networked Vars | :heavy_check_mark: | :heavy_check_mark:
 Custom sync structures | :heavy_check_mark: | :heavy_multiplication_x:
+Unlimited Networked Vars (per MonoBehaviour) | :heavy_check_mark: | :heavy_multiplication_x:
 Duplex Networked Vars | :heavy_check_mark: | :heavy_multiplication_x:
 Multi-project | :heavy_check_mark: | :heavy_minus_sign:
 Built-in lag compensation | :heavy_check_mark: | :heavy_multiplication_x:
