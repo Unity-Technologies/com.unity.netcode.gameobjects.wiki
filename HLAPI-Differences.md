@@ -11,7 +11,7 @@ Connection Approval | :heavy_check_mark: | :heavy_multiplication_x:
 KeyExchange | :heavy_check_mark: | :heavy_multiplication_x:
 Message encryption | :heavy_check_mark: | :heavy_multiplication_x:
 Message authentication | :heavy_check_mark: | :heavy_multiplication_x:
-TLS Certificates | :heavy_check_mark: (PFX) | :heavy_multiplication_x:
+TLS Certificates | :heavy_check_mark: (PKCS #12) | :heavy_multiplication_x:
 Custom Tickrate | :heavy_check_mark: | :heavy_multiplication_x:
 Network Time | :heavy_check_mark: | :heavy_multiplication_x:
 Synced / Networked Vars | :heavy_check_mark: | :heavy_check_mark:
