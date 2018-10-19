@@ -1,0 +1,22 @@
+Feature | MLAPI | HLAPI / Mirror
+--------|-------|---------------
+Host support | :heavy_check_mark: | :heavy_check_mark:
+Spawn management | :heavy_check_mark: | :heavy_check_mark:
+Messaging system | :heavy_check_mark: | :heavy_check_mark:
+Scene management | :heavy_check_mark: | :heavy_check_mark:
+Behaviour based messaging | :heavy_check_mark: | :heavy_check_mark:
+Custom messaging | :heavy_check_mark: | :heavy_multiplication_x:
+Connection Approval | :heavy_check_mark: | :heavy_multiplication_x:
+KeyExchange | :heavy_check_mark: | :heavy_multiplication_x:
+Message encryption | :heavy_check_mark: | :heavy_multiplication_x:
+Message authentication | :heavy_check_mark: | :heavy_multiplication_x:
+Custom Tickrate | :heavy_check_mark: | :heavy_multiplication_x:
+Network Time | :heavy_check_mark: | :heavy_multiplication_x:
+Synced / Networked Vars | :heavy_check_mark: | :heavy_check_mark:
+Custom sync structures | :heavy_check_mark: | :heavy_multiplication_x:
+Duplex Networked Vars | :heavy_check_mark: | :heavy_multiplication_x:
+Multi-project | :heavy_check_mark: | :heavy_minus_sign:
+Built-in lag compensation | :heavy_check_mark: | :heavy_multiplication_x:
+BitStream | :heavy_check_mark: | :heavy_multiplication_x:
+BitWriter/BitReader (or similar packer) | :heavy_check_mark: | :heavy_multiplication_x:
+Network Profiler | :heavy_check_mark: | :heavy_multiplication_x:
