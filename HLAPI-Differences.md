@@ -13,7 +13,7 @@ Message encryption | :heavy_check_mark: | :heavy_multiplication_x:
 Message authentication | :heavy_check_mark: | :heavy_multiplication_x:
 TLS Certificates | :heavy_check_mark: (PKCS #12) | :heavy_multiplication_x:
 Custom Tickrate | :heavy_check_mark: | :heavy_multiplication_x:
-Network Time | :heavy_check_mark: | :heavy_multiplication_x:
+Network Time | :heavy_check_mark: | :heavy_multiplication_x: (Mirror has)
 Synced / Networked Vars | :heavy_check_mark: | :heavy_check_mark:
 Custom sync structures | :heavy_check_mark: | :heavy_multiplication_x:
 Unlimited Networked Vars (per MonoBehaviour) | :heavy_check_mark: | :heavy_multiplication_x:
