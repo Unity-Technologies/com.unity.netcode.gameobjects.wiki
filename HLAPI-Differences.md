@@ -6,7 +6,7 @@ Messaging system | :heavy_check_mark: | :heavy_check_mark:
 Scene management | :heavy_check_mark: | :heavy_check_mark:
 Behaviour based messaging | :heavy_check_mark: | :heavy_check_mark:
 Custom messaging | :heavy_check_mark: | :heavy_multiplication_x:
-Per Client Messaging | :heavy_check_mark: | :heavy_multiplication_x:
+Per Client Messaging | :heavy_check_mark: | :heavy_multiplication_x: (Owner or Everyone only)
 Connection Approval | :heavy_check_mark: | :heavy_multiplication_x:
 KeyExchange | :heavy_check_mark: | :heavy_multiplication_x:
 Message encryption | :heavy_check_mark: | :heavy_multiplication_x:
