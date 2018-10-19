@@ -25,4 +25,5 @@ BitStream | :heavy_check_mark: | :heavy_multiplication_x:
 BitWriter/BitReader (or similar packer) | :heavy_check_mark: | :heavy_multiplication_x:
 Network Profiler | :heavy_check_mark: | :heavy_multiplication_x:
 Relay | :heavy_check_mark: (MLAPI-Relay) | :heavy_multiplication_x: (I offered them to integrate it a while back)
+Memory management (Internal) | All Pooled | Reallocated
 P2P | :heavy_multiplication_x: | :heavy_multiplication_x:
