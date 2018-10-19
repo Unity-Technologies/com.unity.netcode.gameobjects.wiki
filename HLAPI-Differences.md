@@ -22,3 +22,4 @@ Built-in lag compensation | :heavy_check_mark: | :heavy_multiplication_x:
 BitStream | :heavy_check_mark: | :heavy_multiplication_x:
 BitWriter/BitReader (or similar packer) | :heavy_check_mark: | :heavy_multiplication_x:
 Network Profiler | :heavy_check_mark: | :heavy_multiplication_x:
+P2P | :heavy_multiplication_x: | :heavy_multiplication_x:
