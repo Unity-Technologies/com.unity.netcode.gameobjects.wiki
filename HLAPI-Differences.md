@@ -5,6 +5,7 @@ Spawn management | :heavy_check_mark: | :heavy_check_mark:
 Messaging system | :heavy_check_mark: | :heavy_check_mark:
 Scene management | :heavy_check_mark: | :heavy_check_mark:
 Behaviour based messaging | :heavy_check_mark: | :heavy_check_mark:
+Custom RPC parameter types | :heavy_check_mark: | :heavy_multiplication_x:
 Custom messaging | :heavy_check_mark: | :heavy_multiplication_x:
 Per Client Messaging | :heavy_check_mark: | :heavy_multiplication_x: (Owner or Everyone only)
 Connection Approval | :heavy_check_mark: | :heavy_multiplication_x:
