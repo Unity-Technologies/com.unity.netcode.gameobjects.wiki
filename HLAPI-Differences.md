@@ -7,7 +7,7 @@ Custom transport | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_
 Scene management | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Behaviour based messaging | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Network Time | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark:
-Send channels | :heavy_check_mark: | :heavy_check_mark: : | :heavy_multiplication_x:
+Send channels | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x:
 Custom RPC parameter types | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Custom messaging | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Per Client RPC | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
