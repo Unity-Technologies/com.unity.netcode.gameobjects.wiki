@@ -3,7 +3,7 @@ Feature | MLAPI | HLAPI | Mirror
 Host support | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Spawn management | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Messaging system | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
-Custom transport | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
+Custom transport | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark:
 Scene management | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Behaviour based messaging | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Network Time | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark:
@@ -19,6 +19,9 @@ TLS Certificates | :heavy_check_mark: | :heavy_multiplication_x:| :heavy_multipl
 Custom Tickrate | :heavy_check_mark: | :heavy_multiplication_x:| :heavy_multiplication_x:
 Synced / Networked Vars | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 Custom sync structures | :heavy_check_mark: | :heavy_multiplication_x:| :heavy_multiplication_x:
+SyncedList | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+SyncedDictionary | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
+SyncedEvent | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: 
 Unlimited Networked Vars (per MonoBehaviour) | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Duplex Networked Vars | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Multi-project | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
