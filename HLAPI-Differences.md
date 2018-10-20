@@ -32,3 +32,4 @@ Network Profiler | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multip
 Relay | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark:
 Pooled memory management (Internal) | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 P2P | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x:
+RPC delegate invoke method | Delegate | Weaver | Weaver
