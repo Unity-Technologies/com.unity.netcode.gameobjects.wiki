@@ -29,7 +29,7 @@ Built-in lag compensation | :heavy_check_mark: | :heavy_multiplication_x: | :hea
 BitStream | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 BitWriter/BitReader (or similar packer) | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Network Profiler | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
-Relay | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark:
+Relay | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x:
 Pooled memory management (Internal) | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 P2P | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x:
 RPC delegate invoke method | Delegate | Weaver | Weaver
