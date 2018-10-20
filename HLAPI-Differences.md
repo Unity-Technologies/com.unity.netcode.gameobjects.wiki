@@ -9,7 +9,8 @@ Behaviour based messaging | :heavy_check_mark: | :heavy_check_mark: | :heavy_che
 Network Time | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark:
 Send channels | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x:
 Custom RPC parameter types | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
-Custom messaging | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
+Custom messaging system | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
+Custom messages | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: 
 Per Client RPC | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Bulk Client RPC | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: 
 Connection Approval | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
@@ -25,7 +26,7 @@ SyncedDictionary | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multip
 SyncedEvent | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: 
 Unlimited Networked Vars (per MonoBehaviour) | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Duplex Networked Vars | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
-NetworkedVar SyncToOwner | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark: 
+NetworkedVar SyncToOwner | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: : 
 NetworkedVar custom write permission | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: 
 NetworkedVar custom read permission | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: 
 Multi-project | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
