@@ -10,7 +10,8 @@ Network Time | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark
 Send channels | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x:
 Custom RPC parameter types | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Custom messaging | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
-Per Client RPC | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
+Per Client RPC | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+Bulk Client RPC | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: 
 Connection Approval | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 KeyExchange | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Message encryption | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
