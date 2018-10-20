@@ -24,6 +24,9 @@ SyncedDictionary | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multip
 SyncedEvent | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: 
 Unlimited Networked Vars (per MonoBehaviour) | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Duplex Networked Vars | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
+NetworkedVar SyncToOwner | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_check_mark: 
+NetworkedVar custom write permission | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: 
+NetworkedVar custom read permission | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: 
 Multi-project | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 Built-in lag compensation | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
 BitStream | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x:
