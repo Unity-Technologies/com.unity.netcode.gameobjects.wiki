@@ -12,5 +12,3 @@ A method to change the current player object from the current player object to a
 A method to destroy the current player object
 ### Update Protocol Spec
 ### Host Migration
-### Code Weaver
-Certain runtime reflection operations are heavy, especially the ones that come with object boxing. The SyncedVar system is mostly affected by this. An approach similar to the HLAPI is prefered. https://blogs.unity3d.com/2014/05/29/unet-syncvar/
