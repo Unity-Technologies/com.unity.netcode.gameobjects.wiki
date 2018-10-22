@@ -21,7 +21,9 @@ InvokeRpc:
 Receive:
     - Reads NetworkId
     - Finds Object
-    - Finds The Behaviour At Index Provided
+    - Reads Behaviour Index
+    - Finds The Behaviour At Index Provided On Object
+    - Reads RPC Method Name Hash
     - Finds The Method With The Hash Provided
     - Invokes It's Delegate With Parameters Or Body
 ```
