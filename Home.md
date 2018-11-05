@@ -1,4 +1,9 @@
 ![](https://i.imgur.com/d0amtqs.png)
+
+# The wiki has moved. Please click [HERE](https://midlevel.github.io/MLAPI/wiki/) to get to the new wiki
+
+
+
 Welcome to the MLAPI wiki!
 
 Please check the wiki articles to get started!
